@@ -1,0 +1,27 @@
+/* ==============================================
+   PAINEL DE CONTROLE - Alterar só aqui!
+   ============================================== */
+:root {
+  /* -- CORES PRINCIPAIS -- */
+  --cor-fundo-principal: #9adb44;
+  --cor-titulo-principal: #ffffff;
+  --cor-texto-secundario: #ffffff; /*cidade, estado e experiência*/
+  --cor-texto-terciario: #000000; /*descrição projetos*/
+  --cor-fundo-claro: #2e9c03;      /* Fundo de cards */
+  --cor-detalhe-claro: #058805; /*habilidades e titulo exp.*/
+
+  /* -- CORES DA SEÇÃO ESCURA (FORMAÇÃO/FOOTER) -- */
+  --cor-fundo-escuro-principal: #000000;
+  --cor-fundo-escuro-secundario: #4d6d03; /*cards, titulo e background footer*/
+  --cor-texto-escuro-principal: #afe658; /*cursos*/
+  --cor-texto-escuro-secundario: #9bc95f; /*texto formação academica e instituição*/
+  --cor-texto-escuro-terciario: #ffffff; /*cursos intensivos e idiomas*/
+
+  /* -- CORES DE DESTAQUE E DETALHES -- */
+  --cor-destaque-1: #d1c009;
+  --cor-destaque-2: #c47f11;
+  --gradiente-detalhe: linear-gradient(var(--cor-destaque-1), var(--cor-destaque-2));
+
+  /* -- FONTES -- */
+  --fonte-principal: 'Fira Sans', sans-serif;
+}
